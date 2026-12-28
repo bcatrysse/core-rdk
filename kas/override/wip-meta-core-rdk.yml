@@ -1,0 +1,7 @@
+header:
+  version: 14
+
+repos:
+  meta-core-rdk:
+    url: https://github.com/bcatrysse/meta-core-rdk.git
+    branch: feature/add-bolt-support
