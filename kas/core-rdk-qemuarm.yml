@@ -14,4 +14,9 @@ local_conf_header:
     QB_KERNEL_CMDLINE_APPEND:append = " video=Virtual-1:1280x720@60"
 
     # Install all available kernel modules needed for bolt Containers: loop.ko nf_*
-    IMAGE_INSTALL:append = " kernel-modules"
+    IMAGE_INSTALL:append = " \
+    kernel-module-loop \
+    kernel-module-nf-conntrack \
+    kernel-module-nf-nat \
+    kernel-module-nf-tables \
+"

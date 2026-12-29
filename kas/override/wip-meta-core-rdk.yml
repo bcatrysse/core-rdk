@@ -5,3 +5,8 @@ repos:
   meta-core-rdk:
     url: https://github.com/bcatrysse/meta-core-rdk.git
     branch: feature/add-bolt-support
+
+local_conf_header:
+  mongoose-provider: |
+    PREFERRED_PROVIDER_mongoose = "mongoose"
+    PREFERRED_VERSION_mongoose = "2.6"
