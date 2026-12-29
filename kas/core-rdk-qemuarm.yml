@@ -12,3 +12,6 @@ local_conf_header:
     # ARM virt: GL virtio-gpu at 1280x720 (matches monorepo qemu-boot / Westeros).
     QB_GRAPHICS:forcevariable = "-device virtio-gpu-gl-pci,edid=on,xres=1280,yres=720"
     QB_KERNEL_CMDLINE_APPEND:append = " video=Virtual-1:1280x720@60"
+
+    # Install all available kernel modules needed for bolt Containers: loop.ko nf_*
+    IMAGE_INSTALL:append = " kernel-modules"
