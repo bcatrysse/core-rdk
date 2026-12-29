@@ -17,6 +17,4 @@ local_conf_header:
     IMAGE_INSTALL:append = " \
     kernel-module-loop \
     kernel-module-nf-conntrack \
-    kernel-module-nf-nat \
-    kernel-module-nf-tables \
-"
+    kernel-module-nf-nat "
