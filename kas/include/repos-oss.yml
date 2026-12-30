@@ -23,3 +23,9 @@ repos:
       meta-python:
       meta-multimedia:
       meta-networking:
+
+# Bitbake provider-name collision on mongoose needed for rialtoserver
+# Removing suitespare search as wrong alternative provider
+local_conf_header:
+  exclude-suitesparse: |
+    BBMASK += "meta-oe/recipes-devtools/suitesparse/"

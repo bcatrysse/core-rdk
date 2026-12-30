@@ -6,6 +6,7 @@
 /*.log
 *.pyc
 __pycache__/
+.kas_shell_history
 
 # Local env
 /venv/
