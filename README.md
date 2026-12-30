@@ -1,5 +1,5 @@
 # RDK Core
-
+MODIFICATIONS in branch "feature/add-bolt-support" as attempt to support running BOLT apps/Containers in qemuarm.  
 Standalone **Core RDK** build: portable middleware on top of
 OSS (poky / OpenEmbedded), authored in `meta-core-rdk`.
 
@@ -62,6 +62,10 @@ docker build -t rdk-kas-builder:latest .
 
 ```bash
 export KAS_CONTAINER_IMAGE=rdk-kas-builder:latest
+kas-container build kas/core-rdk-qemuarm.yml:kas/override/wip-meta-core-rdk.yml  # ARM
+```
+```bash
+Original was:
 kas-container build kas/core-rdk-qemuarm.yml      # ARM
 kas-container build kas/core-rdk-qemux86-64.yml   # x86-64
 ```
